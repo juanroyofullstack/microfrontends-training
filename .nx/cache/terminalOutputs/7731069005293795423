@@ -1,0 +1,6 @@
+
+[7m[1m[31m NX [39m[22m[27m  [31mrequire() of ES Module /Users/juanroyo/Documents/portfolio/microfrontends-training/node_modules/@angular-devkit/build-angular/node_modules/ora/index.js from /Users/juanroyo/Documents/portfolio/microfrontends-training/node_modules/@angular-devkit/build-angular/src/utils/spinner.js not supported.[39m
+
+Instead change the require of index.js in /Users/juanroyo/Documents/portfolio/microfrontends-training/node_modules/@angular-devkit/build-angular/src/utils/spinner.js to a dynamic import() which is available in all CommonJS modules.
+Pass --verbose to see the stacktrace.
+

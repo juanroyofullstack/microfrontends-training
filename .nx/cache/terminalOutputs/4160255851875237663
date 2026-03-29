@@ -1,0 +1,10 @@
+
+[7m[1m[36m NX [39m[22m[27m [1mStarting module federation dev-server for [1mshell[22m[1m with 3 remotes[22m
+
+
+[7m[1m[36m NX [39m[22m[27m [1mBuilding 3 static remotes...[22m
+
+
+[7m[1m[31m NX [39m[22m[27m  [31mRemote failed to start. A complete log can be found in: /Users/juanroyo/Documents/portfolio/microfrontends-training/.nx/workspace-data/2026-03-28T17_33_08_496Z-build.log[39m
+
+

@@ -1,0 +1,27 @@
+- Generating browser application bundles (phase: setup)...
+[1m[33m    TypeScript compiler options "target" and "useDefineForClassFields" are set to "ES2022" and "false" respectively by the Angular CLI. To control ECMA version and features use the Browserslist configuration. For more information, see https://angular.dev/tools/cli/build#configuring-browser-compatibility
+    NOTE: You can set the "target" to "ES2022" in the project's tsconfig to remove this warning.[39m[22m
+[1m[33mCould not find a version for "@angular/animations" in the root "package.json" when collecting shared packages for the Module Federation setup. The package will not be shared.[39m[22m
+[32m✔[39m Browser application bundle generation complete.
+[32m✔[39m Browser application bundle generation complete.
+[1m[31m
+[0m[91mError: [31m[0m[96mdesigner/src/app/remote-entry/entry.ts[0m:[93m136[0m:[93m15[0m - [91merror[0m[90m TS2339: [0mProperty 'on' does not exist on type '{}'.
+
+[7m136[0m     eventBus?.on('selection.changed', (event: { newSelection: any[] }) => {
+[7m   [0m [91m              ~~[0m
+
+
+[0m[91mError: [31m[0m[96mdesigner/src/app/remote-entry/entry.ts[0m:[93m157[0m:[93m15[0m - [91merror[0m[90m TS2339: [0mProperty 'on' does not exist on type '{}'.
+
+[7m157[0m     eventBus?.on('commandStack.changed', () => {
+[7m   [0m [91m              ~~[0m
+
+
+[0m[91mError: [31m[0m[96mdesigner/src/app/remote-entry/entry.ts[0m:[93m281[0m:[93m13[0m - [91merror[0m[90m TS2322: [0mType 'string | undefined' is not assignable to type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+
+[7m281[0m             xml: result.xml,
+[7m   [0m [91m            ~~~[0m
+
+
+[39m[22m

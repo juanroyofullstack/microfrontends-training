@@ -1,0 +1,43 @@
+{
+  "run": {
+    "command": "nx run-many --target=build --projects=tasklist,designer,metadata --configuration=development",
+    "startTime": "2026-03-29T13:10:20.665Z",
+    "endTime": "2026-03-29T13:10:20.742Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "metadata:build:development",
+      "target": "build",
+      "projectName": "metadata",
+      "hash": "311197673057188204",
+      "startTime": "2026-03-29T13:10:20.703Z",
+      "endTime": "2026-03-29T13:10:20.714Z",
+      "params": "",
+      "cacheStatus": "local-cache-hit",
+      "status": 0
+    },
+    {
+      "taskId": "tasklist:build:development",
+      "target": "build",
+      "projectName": "tasklist",
+      "hash": "3885404852292878871",
+      "startTime": "2026-03-29T13:10:20.703Z",
+      "endTime": "2026-03-29T13:10:20.724Z",
+      "params": "",
+      "cacheStatus": "local-cache-hit",
+      "status": 0
+    },
+    {
+      "taskId": "designer:build:development",
+      "target": "build",
+      "projectName": "designer",
+      "hash": "4088764403325806590",
+      "startTime": "2026-03-29T13:10:20.703Z",
+      "endTime": "2026-03-29T13:10:20.734Z",
+      "params": "",
+      "cacheStatus": "local-cache-hit",
+      "status": 0
+    }
+  ]
+}

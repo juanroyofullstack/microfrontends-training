@@ -1,0 +1,28 @@
+<main class="workspace-shell">
+  <header class="workspace-toolbar">
+    <div>
+      <h1>Workflow BPMN Studio</h1>
+      <p>{{ statusMessage }}</p>
+      <p>{{ validationMessage }}</p>
+    </div>
+    <div class="toolbar-actions">
+      <button type="button" (click)="requestSaveXml()">Guardar XML</button>
+      <button type="button" (click)="loadLastDiagram()">Cargar Ultimo</button>
+      <button type="button" (click)="requestValidation()">Validar BPMN</button>
+    </div>
+  </header>
+
+  <section class="workspace-layout">
+    <aside class="panel panel-left">
+      <router-outlet name="left"></router-outlet>
+    </aside>
+
+    <section class="panel panel-center">
+      <router-outlet name="center"></router-outlet>
+    </section>
+
+    <aside class="panel panel-right">
+      <router-outlet name="right"></router-outlet>
+    </aside>
+  </section>
+</main>

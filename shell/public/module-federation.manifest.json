@@ -1,0 +1,5 @@
+{
+  "tasklist": "http://localhost:4201/mf-manifest.json",
+  "designer": "http://localhost:4202/mf-manifest.json",
+  "metadata": "http://localhost:4203/mf-manifest.json"
+}

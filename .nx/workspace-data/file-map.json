@@ -1,0 +1,1015 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.6.3",
+  "pathMappings": {
+    "tasklist/Routes": [
+      "tasklist/src/app/remote-entry/entry.routes.ts"
+    ],
+    "designer/Routes": [
+      "designer/src/app/remote-entry/entry.routes.ts"
+    ],
+    "metadata/Routes": [
+      "metadata/src/app/remote-entry/entry.routes.ts"
+    ],
+    "workflow-contracts": [
+      "workflow-contracts/src/index.ts"
+    ]
+  },
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [],
+    "projectFileMap": {
+      "microfrontends-training": [
+        {
+          "file": ".gitignore",
+          "hash": "1810380913480118819"
+        },
+        {
+          "file": ".node-version",
+          "hash": "2584303573969026423"
+        },
+        {
+          "file": ".nvmrc",
+          "hash": "2584303573969026423"
+        },
+        {
+          "file": ".prettierignore",
+          "hash": "5407418692668764289"
+        },
+        {
+          "file": ".prettierrc",
+          "hash": "16267754514737964994"
+        },
+        {
+          "file": "dist/designer/bpmn.eot",
+          "hash": "11788841526767983366"
+        },
+        {
+          "file": "dist/designer/bpmn.svg",
+          "hash": "11442680487377502367"
+        },
+        {
+          "file": "dist/designer/common.js",
+          "hash": "3695108504429304543"
+        },
+        {
+          "file": "dist/designer/common.js.map",
+          "hash": "9071787558063703702"
+        },
+        {
+          "file": "dist/designer/default-designer_src_app_remote-entry_entry_ts.js",
+          "hash": "16939070858700890461"
+        },
+        {
+          "file": "dist/designer/default-designer_src_app_remote-entry_entry_ts.js.map",
+          "hash": "13581261770003117739"
+        },
+        {
+          "file": "dist/designer/default-node_modules_angular_common_fesm2022_common_mjs.js",
+          "hash": "7124043523978735667"
+        },
+        {
+          "file": "dist/designer/default-node_modules_angular_common_fesm2022_common_mjs.js.map",
+          "hash": "18268348179969709029"
+        },
+        {
+          "file": "dist/designer/default-node_modules_angular_common_fesm2022_http_mjs.js",
+          "hash": "17516504345045437735"
+        },
+        {
+          "file": "dist/designer/default-node_modules_angular_common_fesm2022_http_mjs.js.map",
+          "hash": "11589051572978017245"
+        },
+        {
+          "file": "dist/designer/default-node_modules_angular_core_fesm2022__untracked-chunk_mjs-node_modules_angular_core_fes-2212f0.js",
+          "hash": "10137699186602286511"
+        },
+        {
+          "file": "dist/designer/default-node_modules_angular_core_fesm2022__untracked-chunk_mjs-node_modules_angular_core_fes-2212f0.js.map",
+          "hash": "7754650411753363222"
+        },
+        {
+          "file": "dist/designer/default-node_modules_angular_platform-browser_fesm2022_platform-browser_mjs.js",
+          "hash": "6581730640465992282"
+        },
+        {
+          "file": "dist/designer/default-node_modules_angular_platform-browser_fesm2022_platform-browser_mjs.js.map",
+          "hash": "9811562980666480048"
+        },
+        {
+          "file": "dist/designer/default-node_modules_angular_router_fesm2022_router_mjs.js",
+          "hash": "1907317406426846809"
+        },
+        {
+          "file": "dist/designer/default-node_modules_angular_router_fesm2022_router_mjs.js.map",
+          "hash": "5335617241745722014"
+        },
+        {
+          "file": "dist/designer/default-node_modules_rxjs_dist_esm_internal_Observable_js.js",
+          "hash": "4557813408947120776"
+        },
+        {
+          "file": "dist/designer/default-node_modules_rxjs_dist_esm_internal_Observable_js.js.map",
+          "hash": "5617016059598594075"
+        },
+        {
+          "file": "dist/designer/default-node_modules_rxjs_dist_esm_internal_observable_of_js-node_modules_rxjs_dist_esm_inter-d7ec9d.js",
+          "hash": "1423424553409544111"
+        },
+        {
+          "file": "dist/designer/default-node_modules_rxjs_dist_esm_internal_observable_of_js-node_modules_rxjs_dist_esm_inter-d7ec9d.js.map",
+          "hash": "13470208056040614720"
+        },
+        {
+          "file": "dist/designer/designer_src_bootstrap_ts.js",
+          "hash": "6130798541980823761"
+        },
+        {
+          "file": "dist/designer/designer_src_bootstrap_ts.js.map",
+          "hash": "9111210419150151256"
+        },
+        {
+          "file": "dist/designer/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "dist/designer/index.html",
+          "hash": "4198285642843139743"
+        },
+        {
+          "file": "dist/designer/main.js",
+          "hash": "18176503026046434915"
+        },
+        {
+          "file": "dist/designer/main.js.map",
+          "hash": "2670540252516275527"
+        },
+        {
+          "file": "dist/designer/mf-manifest.json",
+          "hash": "6020436504668787707"
+        },
+        {
+          "file": "dist/designer/mf-stats.json",
+          "hash": "17482803799767271296"
+        },
+        {
+          "file": "dist/designer/node_modules_angular_core_fesm2022_core_mjs.js",
+          "hash": "2075412610336251109"
+        },
+        {
+          "file": "dist/designer/node_modules_angular_core_fesm2022_core_mjs.js.map",
+          "hash": "16991087089913937721"
+        },
+        {
+          "file": "dist/designer/remoteEntry.mjs",
+          "hash": "2542891998207471297"
+        },
+        {
+          "file": "dist/designer/remoteEntry.mjs.map",
+          "hash": "16056640772794039849"
+        },
+        {
+          "file": "dist/designer/styles.css",
+          "hash": "2058267856872081348"
+        },
+        {
+          "file": "dist/designer/styles.css.map",
+          "hash": "15552890084974742832"
+        },
+        {
+          "file": "dist/designer/workflow-contracts_src_index_ts.js",
+          "hash": "977201572351046024"
+        },
+        {
+          "file": "dist/designer/workflow-contracts_src_index_ts.js.map",
+          "hash": "16705283156462207630"
+        },
+        {
+          "file": "dist/metadata/common.js",
+          "hash": "15707414596124889214"
+        },
+        {
+          "file": "dist/metadata/common.js.map",
+          "hash": "746761603088950446"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_angular_common_fesm2022_common_mjs.js",
+          "hash": "3075102584865657214"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_angular_common_fesm2022_common_mjs.js.map",
+          "hash": "18268348179969709029"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_angular_common_fesm2022_http_mjs.js",
+          "hash": "15822574957057659716"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_angular_common_fesm2022_http_mjs.js.map",
+          "hash": "18322736742133655352"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_angular_core_fesm2022__untracked-chunk_mjs-node_modules_angular_core_fes-2212f0.js",
+          "hash": "5026405107460443178"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_angular_core_fesm2022__untracked-chunk_mjs-node_modules_angular_core_fes-2212f0.js.map",
+          "hash": "7754650411753363222"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_angular_forms_fesm2022_forms_mjs.js",
+          "hash": "15888652689170540847"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_angular_forms_fesm2022_forms_mjs.js.map",
+          "hash": "6591568775536838679"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_angular_platform-browser_fesm2022_platform-browser_mjs.js",
+          "hash": "15781019415278877704"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_angular_platform-browser_fesm2022_platform-browser_mjs.js.map",
+          "hash": "9811562980666480048"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_angular_router_fesm2022_router_mjs.js",
+          "hash": "1341594083528591413"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_angular_router_fesm2022_router_mjs.js.map",
+          "hash": "1851721314992477021"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_rxjs_dist_esm_internal_Observable_js.js",
+          "hash": "11413811285821000196"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_rxjs_dist_esm_internal_Observable_js.js.map",
+          "hash": "5617016059598594075"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_rxjs_dist_esm_internal_observable_from_js-node_modules_rxjs_dist_esm_int-eb39ac.js",
+          "hash": "8594232007098713065"
+        },
+        {
+          "file": "dist/metadata/default-node_modules_rxjs_dist_esm_internal_observable_from_js-node_modules_rxjs_dist_esm_int-eb39ac.js.map",
+          "hash": "13587707751642043182"
+        },
+        {
+          "file": "dist/metadata/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "dist/metadata/index.html",
+          "hash": "3447458600806343182"
+        },
+        {
+          "file": "dist/metadata/main.js",
+          "hash": "10473701789426799206"
+        },
+        {
+          "file": "dist/metadata/main.js.map",
+          "hash": "10609571339863907554"
+        },
+        {
+          "file": "dist/metadata/metadata_src_bootstrap_ts.js",
+          "hash": "9361585748740052948"
+        },
+        {
+          "file": "dist/metadata/metadata_src_bootstrap_ts.js.map",
+          "hash": "5806486037466872760"
+        },
+        {
+          "file": "dist/metadata/mf-manifest.json",
+          "hash": "14732374983204652064"
+        },
+        {
+          "file": "dist/metadata/mf-stats.json",
+          "hash": "14910097010845140570"
+        },
+        {
+          "file": "dist/metadata/node_modules_angular_core_fesm2022_core_mjs.js",
+          "hash": "7887292478119550808"
+        },
+        {
+          "file": "dist/metadata/node_modules_angular_core_fesm2022_core_mjs.js.map",
+          "hash": "16991087089913937721"
+        },
+        {
+          "file": "dist/metadata/remoteEntry.mjs",
+          "hash": "15763740945284005609"
+        },
+        {
+          "file": "dist/metadata/remoteEntry.mjs.map",
+          "hash": "11102769504112338954"
+        },
+        {
+          "file": "dist/metadata/styles.css",
+          "hash": "4233010328308641687"
+        },
+        {
+          "file": "dist/metadata/styles.css.map",
+          "hash": "15519200827074065680"
+        },
+        {
+          "file": "dist/metadata/workflow-contracts_src_index_ts.js",
+          "hash": "7915719510245845654"
+        },
+        {
+          "file": "dist/metadata/workflow-contracts_src_index_ts.js.map",
+          "hash": "16705283156462207630"
+        },
+        {
+          "file": "dist/tasklist/common.js",
+          "hash": "16530261420417610955"
+        },
+        {
+          "file": "dist/tasklist/common.js.map",
+          "hash": "12486482022367480814"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_angular_common_fesm2022_common_mjs.js",
+          "hash": "9450578106478753856"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_angular_common_fesm2022_common_mjs.js.map",
+          "hash": "18268348179969709029"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_angular_common_fesm2022_http_mjs.js",
+          "hash": "13148332516867356884"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_angular_common_fesm2022_http_mjs.js.map",
+          "hash": "11589051572978017245"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_angular_core_fesm2022__untracked-chunk_mjs-node_modules_angular_core_fes-2212f0.js",
+          "hash": "8526428490751486428"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_angular_core_fesm2022__untracked-chunk_mjs-node_modules_angular_core_fes-2212f0.js.map",
+          "hash": "7754650411753363222"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_angular_platform-browser_fesm2022_platform-browser_mjs.js",
+          "hash": "16314309649832163071"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_angular_platform-browser_fesm2022_platform-browser_mjs.js.map",
+          "hash": "9811562980666480048"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_angular_router_fesm2022_router_mjs.js",
+          "hash": "13576667486453017961"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_angular_router_fesm2022_router_mjs.js.map",
+          "hash": "5335617241745722014"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_rxjs_dist_esm_internal_Observable_js.js",
+          "hash": "8303256919451211235"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_rxjs_dist_esm_internal_Observable_js.js.map",
+          "hash": "5617016059598594075"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_rxjs_dist_esm_internal_observable_of_js-node_modules_rxjs_dist_esm_inter-d7ec9d.js",
+          "hash": "15325018749909718360"
+        },
+        {
+          "file": "dist/tasklist/default-node_modules_rxjs_dist_esm_internal_observable_of_js-node_modules_rxjs_dist_esm_inter-d7ec9d.js.map",
+          "hash": "13470208056040614720"
+        },
+        {
+          "file": "dist/tasklist/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "dist/tasklist/index.html",
+          "hash": "1642612021532964794"
+        },
+        {
+          "file": "dist/tasklist/main.js",
+          "hash": "3739292828639528842"
+        },
+        {
+          "file": "dist/tasklist/main.js.map",
+          "hash": "17943316514154259836"
+        },
+        {
+          "file": "dist/tasklist/mf-manifest.json",
+          "hash": "15521300801595514564"
+        },
+        {
+          "file": "dist/tasklist/mf-stats.json",
+          "hash": "11985563780684281116"
+        },
+        {
+          "file": "dist/tasklist/node_modules_angular_core_fesm2022_core_mjs.js",
+          "hash": "13154848684489107827"
+        },
+        {
+          "file": "dist/tasklist/node_modules_angular_core_fesm2022_core_mjs.js.map",
+          "hash": "16991087089913937721"
+        },
+        {
+          "file": "dist/tasklist/remoteEntry.mjs",
+          "hash": "16688026067823010575"
+        },
+        {
+          "file": "dist/tasklist/remoteEntry.mjs.map",
+          "hash": "8356738433745562224"
+        },
+        {
+          "file": "dist/tasklist/styles.css",
+          "hash": "6365506078992286377"
+        },
+        {
+          "file": "dist/tasklist/styles.css.map",
+          "hash": "17490624217812068304"
+        },
+        {
+          "file": "dist/tasklist/tasklist_src_bootstrap_ts.js",
+          "hash": "4532179639872629074"
+        },
+        {
+          "file": "dist/tasklist/tasklist_src_bootstrap_ts.js.map",
+          "hash": "961014216834888617"
+        },
+        {
+          "file": "dist/tasklist/workflow-contracts_src_index_ts.js",
+          "hash": "6837886808431167630"
+        },
+        {
+          "file": "dist/tasklist/workflow-contracts_src_index_ts.js.map",
+          "hash": "16705283156462207630"
+        },
+        {
+          "file": "eslint.config.mjs",
+          "hash": "12926286793420397906",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "jest.config.ts",
+          "hash": "6870352021923392442",
+          "deps": [
+            "npm:jest",
+            "npm:@nx/jest"
+          ]
+        },
+        {
+          "file": "jest.preset.js",
+          "hash": "9430166341120122740",
+          "deps": [
+            "npm:@nx/jest"
+          ]
+        },
+        {
+          "file": "nx.json",
+          "hash": "3320288270200293801"
+        },
+        {
+          "file": "package-lock.json",
+          "hash": "4752477458481342146"
+        },
+        {
+          "file": "package.json",
+          "hash": "13723467910124903239"
+        },
+        {
+          "file": "scripts/check-node-version.js",
+          "hash": "9800428446253903725"
+        },
+        {
+          "file": "tsconfig.base.json",
+          "hash": "12426226812986112667"
+        }
+      ],
+      "workflow-contracts": [
+        {
+          "file": "workflow-contracts/README.md",
+          "hash": "77933761973873619"
+        },
+        {
+          "file": "workflow-contracts/project.json",
+          "hash": "3001599296227869693"
+        },
+        {
+          "file": "workflow-contracts/src/index.ts",
+          "hash": "9651159557690323152"
+        },
+        {
+          "file": "workflow-contracts/src/lib/workflow-contracts.ts",
+          "hash": "5986111029526458714"
+        },
+        {
+          "file": "workflow-contracts/tsconfig.json",
+          "hash": "14348528073521137485"
+        },
+        {
+          "file": "workflow-contracts/tsconfig.lib.json",
+          "hash": "9908975088309596753"
+        }
+      ],
+      "metadata": [
+        {
+          "file": "metadata/eslint.config.mjs",
+          "hash": "2510882000555660052",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "metadata/jest.config.cts",
+          "hash": "16881169167366564262"
+        },
+        {
+          "file": "metadata/module-federation.config.ts",
+          "hash": "9537681285869825265",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        },
+        {
+          "file": "metadata/project.json",
+          "hash": "10727079367810584015"
+        },
+        {
+          "file": "metadata/public/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "metadata/src/app/app.config.ts",
+          "hash": "4436923392211261843",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "metadata/src/app/app.routes.ts",
+          "hash": "12432514961207439410",
+          "deps": [
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "metadata/src/app/remote-entry/entry.routes.ts",
+          "hash": "3867460417164941437",
+          "deps": [
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "metadata/src/app/remote-entry/entry.ts",
+          "hash": "9376538203676936999",
+          "deps": [
+            "npm:@angular/common",
+            "npm:@angular/core",
+            "npm:@angular/forms",
+            "workflow-contracts"
+          ]
+        },
+        {
+          "file": "metadata/src/app/remote-entry/nx-welcome.ts",
+          "hash": "5387593636816295857",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "metadata/src/bootstrap.ts",
+          "hash": "13646108659156824644",
+          "deps": [
+            "npm:@angular/platform-browser"
+          ]
+        },
+        {
+          "file": "metadata/src/index.html",
+          "hash": "17641021009185614270"
+        },
+        {
+          "file": "metadata/src/main.ts",
+          "hash": "14701344671644104227"
+        },
+        {
+          "file": "metadata/src/styles.css",
+          "hash": "5195668842064076916"
+        },
+        {
+          "file": "metadata/src/test-setup.ts",
+          "hash": "13317557134094625390",
+          "deps": [
+            "npm:jest-preset-angular"
+          ]
+        },
+        {
+          "file": "metadata/tsconfig.app.json",
+          "hash": "11306489790830740478"
+        },
+        {
+          "file": "metadata/tsconfig.json",
+          "hash": "11244760215084320291"
+        },
+        {
+          "file": "metadata/tsconfig.spec.json",
+          "hash": "1029128818174064697"
+        },
+        {
+          "file": "metadata/webpack.config.ts",
+          "hash": "383329064200880040",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        },
+        {
+          "file": "metadata/webpack.prod.config.ts",
+          "hash": "2861062658584108841",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        }
+      ],
+      "tasklist": [
+        {
+          "file": "tasklist/eslint.config.mjs",
+          "hash": "2510882000555660052",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "tasklist/jest.config.cts",
+          "hash": "18298071662837605670"
+        },
+        {
+          "file": "tasklist/module-federation.config.ts",
+          "hash": "1568495090738831929",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        },
+        {
+          "file": "tasklist/project.json",
+          "hash": "5308889154525788008"
+        },
+        {
+          "file": "tasklist/public/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "tasklist/src/app/app.config.ts",
+          "hash": "4436923392211261843",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "tasklist/src/app/app.routes.ts",
+          "hash": "12432514961207439410",
+          "deps": [
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "tasklist/src/app/remote-entry/entry.routes.ts",
+          "hash": "3867460417164941437",
+          "deps": [
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "tasklist/src/app/remote-entry/entry.ts",
+          "hash": "4110779608873281517",
+          "deps": [
+            "npm:@angular/common",
+            "npm:@angular/core",
+            "workflow-contracts"
+          ]
+        },
+        {
+          "file": "tasklist/src/app/remote-entry/nx-welcome.ts",
+          "hash": "11093166525946244641",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "tasklist/src/bootstrap.ts",
+          "hash": "13646108659156824644",
+          "deps": [
+            "npm:@angular/platform-browser"
+          ]
+        },
+        {
+          "file": "tasklist/src/index.html",
+          "hash": "5917022451833273779"
+        },
+        {
+          "file": "tasklist/src/main.ts",
+          "hash": "14701344671644104227"
+        },
+        {
+          "file": "tasklist/src/styles.css",
+          "hash": "5195668842064076916"
+        },
+        {
+          "file": "tasklist/src/test-setup.ts",
+          "hash": "13317557134094625390",
+          "deps": [
+            "npm:jest-preset-angular"
+          ]
+        },
+        {
+          "file": "tasklist/tsconfig.app.json",
+          "hash": "11306489790830740478"
+        },
+        {
+          "file": "tasklist/tsconfig.json",
+          "hash": "11244760215084320291"
+        },
+        {
+          "file": "tasklist/tsconfig.spec.json",
+          "hash": "1029128818174064697"
+        },
+        {
+          "file": "tasklist/webpack.config.ts",
+          "hash": "383329064200880040",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        },
+        {
+          "file": "tasklist/webpack.prod.config.ts",
+          "hash": "2861062658584108841",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        }
+      ],
+      "shell": [
+        {
+          "file": "shell/eslint.config.mjs",
+          "hash": "2510882000555660052",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "shell/jest.config.cts",
+          "hash": "5066566155428055512"
+        },
+        {
+          "file": "shell/module-federation.config.ts",
+          "hash": "5666563398839403807",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        },
+        {
+          "file": "shell/project.json",
+          "hash": "14588413404316748833"
+        },
+        {
+          "file": "shell/public/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "shell/public/module-federation.manifest.json",
+          "hash": "14650228368001437032"
+        },
+        {
+          "file": "shell/src/app/app.config.ts",
+          "hash": "4436923392211261843",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "shell/src/app/app.css",
+          "hash": "8371500250273820795"
+        },
+        {
+          "file": "shell/src/app/app.html",
+          "hash": "5685432230474999355"
+        },
+        {
+          "file": "shell/src/app/app.routes.ts",
+          "hash": "9864481836600903529",
+          "deps": [
+            "npm:@angular/router",
+            "npm:@module-federation/enhanced",
+            "tasklist",
+            "designer",
+            "metadata"
+          ]
+        },
+        {
+          "file": "shell/src/app/app.spec.ts",
+          "hash": "7396461371286541064",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "shell/src/app/app.ts",
+          "hash": "12798318777351255747",
+          "deps": [
+            "npm:@angular/common",
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "workflow-contracts"
+          ]
+        },
+        {
+          "file": "shell/src/app/nx-welcome.ts",
+          "hash": "3945214389234648390",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "shell/src/bootstrap.ts",
+          "hash": "3314327030169821486",
+          "deps": [
+            "npm:@angular/platform-browser"
+          ]
+        },
+        {
+          "file": "shell/src/index.html",
+          "hash": "14317349538017343657"
+        },
+        {
+          "file": "shell/src/main.ts",
+          "hash": "5544067178961986833",
+          "deps": [
+            "npm:@module-federation/enhanced"
+          ]
+        },
+        {
+          "file": "shell/src/styles.css",
+          "hash": "5195668842064076916"
+        },
+        {
+          "file": "shell/src/test-setup.ts",
+          "hash": "13317557134094625390",
+          "deps": [
+            "npm:jest-preset-angular"
+          ]
+        },
+        {
+          "file": "shell/tsconfig.app.json",
+          "hash": "2175850791892944671"
+        },
+        {
+          "file": "shell/tsconfig.json",
+          "hash": "11244760215084320291"
+        },
+        {
+          "file": "shell/tsconfig.spec.json",
+          "hash": "1029128818174064697"
+        },
+        {
+          "file": "shell/webpack.config.ts",
+          "hash": "383329064200880040",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        }
+      ],
+      "designer": [
+        {
+          "file": "designer/eslint.config.mjs",
+          "hash": "2510882000555660052",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "designer/jest.config.cts",
+          "hash": "4964410419114327695"
+        },
+        {
+          "file": "designer/module-federation.config.ts",
+          "hash": "17236780608100098101",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        },
+        {
+          "file": "designer/project.json",
+          "hash": "2973843346923725931"
+        },
+        {
+          "file": "designer/public/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "designer/src/app/app.config.ts",
+          "hash": "4436923392211261843",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "designer/src/app/app.routes.ts",
+          "hash": "12432514961207439410",
+          "deps": [
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "designer/src/app/remote-entry/entry.routes.ts",
+          "hash": "3867460417164941437",
+          "deps": [
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "designer/src/app/remote-entry/entry.ts",
+          "hash": "18359529277246894144",
+          "deps": [
+            "npm:@angular/common",
+            "npm:@angular/core",
+            "npm:bpmn-js",
+            "workflow-contracts"
+          ]
+        },
+        {
+          "file": "designer/src/app/remote-entry/nx-welcome.ts",
+          "hash": "6364760240737353993",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "designer/src/bootstrap.ts",
+          "hash": "13646108659156824644",
+          "deps": [
+            "npm:@angular/platform-browser"
+          ]
+        },
+        {
+          "file": "designer/src/index.html",
+          "hash": "15244375326089115148"
+        },
+        {
+          "file": "designer/src/main.ts",
+          "hash": "14701344671644104227"
+        },
+        {
+          "file": "designer/src/styles.css",
+          "hash": "3216689487096558038"
+        },
+        {
+          "file": "designer/src/test-setup.ts",
+          "hash": "13317557134094625390",
+          "deps": [
+            "npm:jest-preset-angular"
+          ]
+        },
+        {
+          "file": "designer/tsconfig.app.json",
+          "hash": "11306489790830740478"
+        },
+        {
+          "file": "designer/tsconfig.json",
+          "hash": "11244760215084320291"
+        },
+        {
+          "file": "designer/tsconfig.spec.json",
+          "hash": "1029128818174064697"
+        },
+        {
+          "file": "designer/webpack.config.ts",
+          "hash": "383329064200880040",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        },
+        {
+          "file": "designer/webpack.prod.config.ts",
+          "hash": "2861062658584108841",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "8485849076704870876"
+}

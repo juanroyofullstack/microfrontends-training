@@ -1,0 +1,160 @@
+
+ NX   Running target build for 3 projects:
+
+- tasklist
+- designer
+- metadata
+
+
+
+> nx run metadata:build:development  [existing outputs match the cache, left as is]
+
+- Generating browser application bundles (phase: setup)...
+    TypeScript compiler options "target" and "useDefineForClassFields" are set to "ES2022" and "false" respectively by the Angular CLI. To control ECMA version and features use the Browserslist configuration. For more information, see https://angular.dev/tools/cli/build#configuring-browser-compatibility
+    NOTE: You can set the "target" to "ES2022" in the project's tsconfig to remove this warning.
+Could not find a version for "@angular/animations" in the root "package.json" when collecting shared packages for the Module Federation setup. The package will not be shared.
+✔ Browser application bundle generation complete.
+✔ Browser application bundle generation complete.
+- Copying assets...
+✔ Copying assets complete.
+- Generating index html...
+✔ Index html generation complete.
+
+Initial chunk files                                                                                     | Names         |  Raw size
+main.js                                                                                                 | main          | 346.84 kB | 
+remoteEntry.mjs                                                                                         | metadata      | 345.42 kB | 
+styles.css                                                                                              | styles        |   1.06 kB | 
+                                                                                                        | vendor        |   0 bytes | 
+
+                                                                                                        | Initial total | 693.32 kB
+
+Lazy chunk files                                                                                        | Names         |  Raw size
+node_modules_angular_core_fesm2022_core_mjs.js                                                          | -             |   1.22 MB | 
+default-node_modules_angular_router_fesm2022_router_mjs.js                                              | -             | 319.80 kB | 
+default-node_modules_angular_common_fesm2022_common_mjs.js                                              | -             | 219.80 kB | 
+default-node_modules_angular_forms_fesm2022_forms_mjs.js                                                | -             | 188.42 kB | 
+default-node_modules_angular_common_fesm2022_http_mjs.js                                                | -             | 120.61 kB | 
+default-node_modules_angular_platform-browser_fesm2022_platform-browser_mjs.js                          | -             |  73.57 kB | 
+default-node_modules_rxjs_dist_esm_internal_observable_from_js-node_modules_rxjs_dist_esm_int-eb39ac.js | -             |  56.99 kB | 
+common.js                                                                                               | common        |  28.34 kB | 
+default-node_modules_rxjs_dist_esm_internal_Observable_js.js                                            | -             |  26.43 kB | 
+default-node_modules_angular_core_fesm2022__untracked-chunk_mjs-node_modules_angular_core_fes-2212f0.js | -             |  21.37 kB | 
+metadata_src_bootstrap_ts.js                                                                            | bootstrap     |   2.75 kB | 
+workflow-contracts_src_index_ts.js                                                                      | -             |   1.69 kB | 
+                                                                                                        | -             |   0 bytes | 
+                                                                                                        | -             |   0 bytes | 
+                                                                                                        | -             |   0 bytes | 
+                                                                                                        | -             |   0 bytes | 
+
+Build at: 2026-03-28T17:33:16.607Z - Hash: 4cfcf2d5826eae4f - Time: 6315ms
+
+Warning: /Users/juanroyo/Documents/portfolio/microfrontends-training/metadata/src/app/remote-entry/nx-welcome.ts is part of the TypeScript compilation but it's unused.
+Add only entry points to the 'files' or 'include' properties in your tsconfig.
+
+
+
+> nx run tasklist:build:development  [existing outputs match the cache, left as is]
+
+- Generating browser application bundles (phase: setup)...
+    TypeScript compiler options "target" and "useDefineForClassFields" are set to "ES2022" and "false" respectively by the Angular CLI. To control ECMA version and features use the Browserslist configuration. For more information, see https://angular.dev/tools/cli/build#configuring-browser-compatibility
+    NOTE: You can set the "target" to "ES2022" in the project's tsconfig to remove this warning.
+Could not find a version for "@angular/animations" in the root "package.json" when collecting shared packages for the Module Federation setup. The package will not be shared.
+✔ Browser application bundle generation complete.
+✔ Browser application bundle generation complete.
+- Copying assets...
+✔ Copying assets complete.
+- Generating index html...
+✔ Index html generation complete.
+
+Initial chunk files                                                                                     | Names         |  Raw size
+main.js                                                                                                 | main          | 344.58 kB | 
+remoteEntry.mjs                                                                                         | tasklist      | 343.16 kB | 
+styles.css                                                                                              | styles        |   1.06 kB | 
+                                                                                                        | vendor        |   0 bytes | 
+
+                                                                                                        | Initial total | 688.80 kB
+
+Lazy chunk files                                                                                        | Names         |  Raw size
+node_modules_angular_core_fesm2022_core_mjs.js                                                          | -             |   1.22 MB | 
+default-node_modules_angular_router_fesm2022_router_mjs.js                                              | -             | 306.99 kB | 
+default-node_modules_angular_common_fesm2022_common_mjs.js                                              | -             | 219.80 kB | 
+default-node_modules_angular_common_fesm2022_http_mjs.js                                                | -             | 107.80 kB | 
+default-node_modules_angular_platform-browser_fesm2022_platform-browser_mjs.js                          | -             |  73.57 kB | 
+default-node_modules_rxjs_dist_esm_internal_observable_of_js-node_modules_rxjs_dist_esm_inter-d7ec9d.js | -             |  69.80 kB | 
+default-node_modules_rxjs_dist_esm_internal_Observable_js.js                                            | -             |  26.43 kB | 
+common.js                                                                                               | common        |  24.57 kB | 
+default-node_modules_angular_core_fesm2022__untracked-chunk_mjs-node_modules_angular_core_fes-2212f0.js | -             |  21.37 kB | 
+tasklist_src_bootstrap_ts.js                                                                            | bootstrap     |   2.75 kB | 
+workflow-contracts_src_index_ts.js                                                                      | -             |   1.69 kB | 
+                                                                                                        | -             |   0 bytes | 
+                                                                                                        | -             |   0 bytes | 
+                                                                                                        | -             |   0 bytes | 
+                                                                                                        | -             |   0 bytes | 
+
+Build at: 2026-03-28T17:33:16.533Z - Hash: cff07c0c84f65ce6 - Time: 6242ms
+
+Warning: /Users/juanroyo/Documents/portfolio/microfrontends-training/tasklist/src/app/remote-entry/nx-welcome.ts is part of the TypeScript compilation but it's unused.
+Add only entry points to the 'files' or 'include' properties in your tsconfig.
+
+
+
+> nx run designer:build:development
+
+- Generating browser application bundles (phase: setup)...
+    TypeScript compiler options "target" and "useDefineForClassFields" are set to "ES2022" and "false" respectively by the Angular CLI. To control ECMA version and features use the Browserslist configuration. For more information, see https://angular.dev/tools/cli/build#configuring-browser-compatibility
+    NOTE: You can set the "target" to "ES2022" in the project's tsconfig to remove this warning.
+Could not find a version for "@angular/animations" in the root "package.json" when collecting shared packages for the Module Federation setup. The package will not be shared.
+✔ Browser application bundle generation complete.
+✔ Browser application bundle generation complete.
+- Copying assets...
+✔ Copying assets complete.
+- Generating index html...
+✔ Index html generation complete.
+
+Initial chunk files                                                                                     | Names         |  Raw size
+main.js                                                                                                 | main          | 344.78 kB | 
+remoteEntry.mjs                                                                                         | designer      | 343.39 kB | 
+styles.css                                                                                              | styles        | 118.31 kB | 
+                                                                                                        | vendor        |   0 bytes | 
+
+                                                                                                        | Initial total | 806.49 kB
+
+Lazy chunk files                                                                                        | Names         |  Raw size
+default-designer_src_app_remote-entry_entry_ts.js                                                       | -             |   2.15 MB | 
+node_modules_angular_core_fesm2022_core_mjs.js                                                          | -             |   1.22 MB | 
+default-node_modules_angular_router_fesm2022_router_mjs.js                                              | -             | 307.12 kB | 
+default-node_modules_angular_common_fesm2022_common_mjs.js                                              | -             | 219.82 kB | 
+default-node_modules_angular_common_fesm2022_http_mjs.js                                                | -             | 107.82 kB | 
+default-node_modules_angular_platform-browser_fesm2022_platform-browser_mjs.js                          | -             |  73.58 kB | 
+default-node_modules_rxjs_dist_esm_internal_observable_of_js-node_modules_rxjs_dist_esm_inter-d7ec9d.js | -             |  69.93 kB | 
+default-node_modules_rxjs_dist_esm_internal_Observable_js.js                                            | -             |  26.48 kB | 
+default-node_modules_angular_core_fesm2022__untracked-chunk_mjs-node_modules_angular_core_fes-2212f0.js | -             |  21.38 kB | 
+common.js                                                                                               | common        |  15.99 kB | 
+designer_src_bootstrap_ts.js                                                                            | bootstrap     |   2.76 kB | 
+workflow-contracts_src_index_ts.js                                                                      | -             |   1.70 kB | 
+                                                                                                        | -             |   0 bytes | 
+                                                                                                        | -             |   0 bytes | 
+                                                                                                        | -             |   0 bytes | 
+
+Build at: 2026-03-28T17:33:39.243Z - Hash: aa791b5b80cb99e9 - Time: 2157ms
+
+Warning: /Users/juanroyo/Documents/portfolio/microfrontends-training/designer/src/app/remote-entry/nx-welcome.ts is part of the TypeScript compilation but it's unused.
+Add only entry points to the 'files' or 'include' properties in your tsconfig.
+
+Warning: /Users/juanroyo/Documents/portfolio/microfrontends-training/node_modules/bpmn-js/lib/model/Types.ts is part of the TypeScript compilation but it's unused.
+Add only entry points to the 'files' or 'include' properties in your tsconfig.
+
+Warning: /Users/juanroyo/Documents/portfolio/microfrontends-training/node_modules/diagram-js/lib/model/Types.ts is part of the TypeScript compilation but it's unused.
+Add only entry points to the 'files' or 'include' properties in your tsconfig.
+
+Warning: /Users/juanroyo/Documents/portfolio/microfrontends-training/node_modules/diagram-js/lib/util/Types.ts is part of the TypeScript compilation but it's unused.
+Add only entry points to the 'files' or 'include' properties in your tsconfig.
+
+
+
+
+
+ NX   Successfully ran target build for 3 projects
+
+Nx read the output from the cache instead of running the command for 2 out of 3 tasks.
+

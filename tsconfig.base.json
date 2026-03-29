@@ -1,0 +1,25 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "tasklist/Routes": ["tasklist/src/app/remote-entry/entry.routes.ts"],
+      "designer/Routes": ["designer/src/app/remote-entry/entry.routes.ts"],
+      "metadata/Routes": ["metadata/src/app/remote-entry/entry.routes.ts"],
+      "workflow-contracts": ["workflow-contracts/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
